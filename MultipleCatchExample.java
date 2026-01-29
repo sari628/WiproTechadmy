@@ -1,0 +1,34 @@
+package wiproTechademy;
+
+public class MultipleCatchExample {
+public static void main(String[] args)
+{
+try {
+	int a = 10;
+	int b = 2;
+	int result = a / b;
+	System.out.println("Result: " + result);
+	
+	int arr[]= {10, 20, 30};
+	
+	System.out.println(arr[5]);
+	
+	}
+	 catch(ArithmeticException e)
+	{
+	System.out.println(" Arithmetic Exception occurred");
+	}
+ 
+	catch(ArrayIndexOutOfBoundsException e)
+{
+	System.out.println("Array index out of");
+}
+catch (Exception e)
+{
+		System.out.println("Generic Exception");
+}
+}
+}
+ 
+
+
